@@ -100,9 +100,9 @@ params:
     - pics
 ```
 
-#### 6. MathJax
+#### 6. Math Typesetting
 
-Just add `params.enableMathJax: true` to config, then `mathjax.js`(provided by [Mathjx.org](https://www.mathjax.org/)) will load from cdn in regular page.
+Just add `params.mathRender: true` to config, then `katex.js`(provided by [katex.org](https://katex.org/)) will load from cdn in regular page.
 
 #### 7. Comment
 
