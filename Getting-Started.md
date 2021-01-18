@@ -106,16 +106,56 @@ Just add `params.enableMathJax: true` to config, then `mathjax.js`(provided by [
 
 #### 7. Comment
 
+```yaml
+params:
+  disableComment: true
+  disableCommentByType:
+    - page
+  thirdPartyComment: |
+    this is your comment
+```
 
 If you want to use Disqus as commenting service, just add `disqusShortname: your-name` to config.
 
-Comment will be hidden when `disableComment` is `true`. And if you just wanna some type of content hide comments, `disableCommentByType`
+Comment will be hidden when `disableComment` is `true`. And if you just wanna some type of content hide comments, `disableCommentByType` can be used. Here is an example of content which comments was disabled.
 
+```
+# exampleSite/content/about.md
+---
+date: 2019-05-28
+type: page
+title: "About"
+---
+```
 
+Other third-party comment systems are also supported, such as valine can by configured with multi-line.
 
-
-
+```yaml
+  thirdPartyComment: |
+    <div id="vcomments"></div>
+    <script src="//cdn.jsdelivr.net/npm/valine@1.4.14/dist/Valine.min.js"></script>
+    <script type="text/javascript">
+          new Valine({
+              el: '#vcomments',
+              appId: 'app-id',
+              appKey: 'app-key',
+              placeholder: 'feel free to comment',
+              avatar: 'robohash',
+              highlight: true,
+              requiredFields: ['nick','mail'],
+              meta: ['nick','mail','link'],
+      });
+    </script>
+```
 
 
 ## FAQ
 
+**1. minification breaks inline SVG**
+
+Hugo added configurations to works with inline-svg: <https://github.com/gohugoio/hugo/issues/6750>. Just only disable `minify` with svg. Here is an example:
+
+```yaml
+minify:
+  disableSVG: true
+```
