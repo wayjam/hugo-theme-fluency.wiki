@@ -1,6 +1,6 @@
 Welcome to the hugo-theme-fluency wiki!
 
-### Installation & Update
+## Installation & Update
 
 Install with Git Submodule:
 
@@ -16,9 +16,9 @@ To update with:
 git submodule update --rebase --remote
 ```
 
-### Configuration
+## Configuration
 
-#### 1. Highlight
+### Highlight
 
 Enable [highlight](https://gohugo.io/getting-started/configuration-markup#highlight) as below.
 
@@ -27,7 +27,7 @@ pygmentsUseClasses: true # enable theme-defined highlight style
 pygmentsCodefences: true
 ```
 
-#### 2. Menus
+### Menus
 
 More info about hugo menus, please refer to [Hugo - Menus](https://gohugo.io/content-management/menus/).
 
@@ -80,7 +80,7 @@ params:
     archives: 20
 ```
 
-#### 4. Copyright
+### Copyright
 
 ```yaml
 params:
@@ -89,7 +89,7 @@ params:
 
 HTML string is allowed.
 
-#### 5. Main Sections
+### Main Sections
 
 Main sections will list at index page. Section name will be shown before every post date when mainSections is greater than one.
 
@@ -100,11 +100,11 @@ params:
     - pics
 ```
 
-#### 6. Math Typesetting
+### Math Typesetting
 
 Just add `params.mathRender: true` to config, then `katex.js`(provided by [katex.org](https://katex.org/)) will load from cdn in regular page.
 
-#### 7. Comment
+### Comment
 
 ```yaml
 params:
@@ -146,6 +146,15 @@ Other third-party comment systems are also supported, such as valine can by conf
               meta: ['nick','mail','link'],
       });
     </script>
+```
+
+### Feature
+
+```
+  disableSocialShare: false
+  disableIndexSummary: false
+  disableAnchorHeading: false
+  disableBreadcrumb: false
 ```
 
 
