@@ -155,6 +155,7 @@ Other third-party comment systems are also supported, such as valine can by conf
   disableIndexSummary: false
   disableAnchorHeading: false
   disableBreadcrumb: false
+  enableFullContentRSS: true
 ```
 
 
